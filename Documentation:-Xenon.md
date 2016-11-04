@@ -19,6 +19,6 @@ The define `SSE_ALLOW` in `SSE.h` configures whether or not SSE should be used (
 Classes and namespaces in the 'Xenon' namespace:
 ------------------------------------------------
 
-* `GPU`: A namespace for all directly gpu-related Xenon features, such as buffers
-* `Geometry`: A namespace for all geometry utilities provided buy Xenon, such as generated primitive creation
-* `Math`: A namespace containing the Xenon linear algebra (and other math related code) library
+* **`GPU`**: A namespace for all directly gpu-related Xenon features, such as buffers
+* **`Geometry`**: A namespace for all geometry utilities provided buy Xenon, such as generated primitive creation
+* **`Math`**: A namespace containing the Xenon linear algebra (and other math related code) library
