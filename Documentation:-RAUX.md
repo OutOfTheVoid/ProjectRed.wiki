@@ -6,7 +6,7 @@ It is a class library designed to make loading and parsing implemented file form
 
 The overall namespace is defined in [RAUX/RAUX.h](https://github.com/OutOfTheVoid/ProjectRed/blob/master/include/RAUX/RAUX.h)
 
-the define `RAUX_XENON_INTERFACE` in `RAUX.h` configures whether or not RAUX should interface with and depend on[Xenon](https://github.com/OutOfTheVoid/ProjectRed/wiki/Documentation:-Xenon).
+the define `RAUX_XENON_INTERFACE` in `RAUX.h` configures whether or not RAUX should interface with and depend on [Xenon](https://github.com/OutOfTheVoid/ProjectRed/wiki/Documentation:-Xenon).
 
 ### Classes and namespaces in the `RAUX` namespace:
 * `File`: Represents a binary file
