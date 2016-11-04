@@ -1,4 +1,4 @@
-# Documentation: RAUX
+# Documentation: Xenon
 
 **Xenon** is an OpenGL abstraction library.
 
