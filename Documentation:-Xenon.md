@@ -17,6 +17,7 @@ An SSE optimization toolset is defined in [Xenon/SSE.h](https://github.com/OutOf
 
 The define `SSE_ALLOW` in `SSE.h` configures whether or not SSE should be used (if made available by the compiler) in generated machine code.
 
+
 Classes and namespaces in the 'Xenon' namespace:
 ------------------------------------------------
 
