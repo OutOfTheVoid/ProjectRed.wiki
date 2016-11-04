@@ -1,5 +1,7 @@
 # Documentation: RAUX
 
+**( Up one level: [Root](https://github.com/OutOfTheVoid/ProjectRed/wiki/Documentation:-Root) )**
+
 **RAUX** is the **R**esource **A**cquisition and **U**tility library (**X**)
 
 It is a class library designed to make loading and parsing implemented file formats easy.
