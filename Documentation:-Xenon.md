@@ -1,5 +1,3 @@
-# Documentation: Xenon
-
 **( Up one level: [Root](https://github.com/OutOfTheVoid/ProjectRed/wiki/Documentation:-Root) )**
 
 Overview
