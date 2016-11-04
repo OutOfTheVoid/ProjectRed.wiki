@@ -4,4 +4,4 @@ Here I'll try to work on documentation and usage examples.
 
 **Quick Links:**
 
-* Soon
+* [What is Project Red?](https://github.com/OutOfTheVoid/ProjectRed/wiki/What-is-Project-Red%3F)
