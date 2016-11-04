@@ -2,6 +2,8 @@
 
 **( Up one level: [Root](https://github.com/OutOfTheVoid/ProjectRed/wiki/Documentation:-Root) )**
 
+### Overview
+
 **Xenon** is an OpenGL abstraction library.
 
 It is a class library designed for modular, efficient 3D and 2D graphics by cleanly and concisely wrapping OpenGL function calls (which interact with server-side object state) in relevant objects. It is designed to wrap OpenGL 3.2, but may be modified easily to cover older or newer versions of the library, to some extent.
