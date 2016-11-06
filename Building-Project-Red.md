@@ -1,0 +1,14 @@
+Project Red is fairly simple to build, as it is just a bunch of cpp files that are built into a binary.
+Currently, for development, [Premake 5](https://github.com/premake/premake-core) is used to configure builds. This means that it should easily be built on Mac and Linux platforms, and with some eventual work, windows.
+
+It may be required to modify both the code and [premake5.lua](https://github.com/OutOfTheVoid/ProjectRed/blob/master/premake5.lua) in order to get it to build on your system, but any system that supports Project Red's dependancies and is supported by premake should be relatively easy to get working.
+
+Currently, Red has been tested to compile and run on these systems:
+
+* Mac OS 10.12 - xcode4, gmake
+* Linux Mint 18 (Cinnamon) - gmake
+
+While work is being done for these systems:
+
+* Windows 10 - vs2015
+* Windows 10 - gmake (via MinGW)
