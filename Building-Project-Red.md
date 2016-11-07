@@ -10,10 +10,10 @@ Currently, Red has been tested to compile and run on these systems:
 
 * Mac OS 10.12 - xcode4, gmake
 * Linux Mint 18 (Cinnamon) - gmake
+* Windows 10 - vs2015
 
 While work is being done for these systems:
 
-* Windows 10 - vs2015
 * Windows 10 - gmake (via MinGW)
 
 On building a custom binary
