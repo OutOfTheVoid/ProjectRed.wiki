@@ -10,7 +10,7 @@ Currently, Red has been tested to compile and run on these systems:
 
 * Mac OS 10.12 - xcode4, gmake
 * Linux Mint 18 (Cinnamon) - gmake
-* Windows 10 - vs2015
+* Windows 10 - vs2015*
 
 While work is being done for these systems:
 
@@ -20,3 +20,7 @@ On building a custom binary
 ---------------------------
 
 At the moment, the only way that Project Red is being built is for the AudioTest and GFXTest binaries, which are contained in their respective main files. In order to build a custom application with Red, you must create a separate `project` in the premake script, or create your own build solution.
+
+---------------------------
+
+Note* that the premake script is setup to use %HOMEPATH%/lib and %HOMEPATH%/include for dependency headers and libraries, so you may want to change this based on how you've collected the dependencies.
