@@ -8,3 +8,4 @@ Here I'll try to work on documentation and usage examples.
 * [Documentation](https://github.com/OutOfTheVoid/ProjectRed/wiki/Documentation:-Root)
 * [Examples and Tutorials](https://github.com/OutOfTheVoid/ProjectRed/wiki/Examples-and-Tutorials)
 * [Building Project Red](https://github.com/OutOfTheVoid/ProjectRed/wiki/Building-Project-Red)
+* [Dependencies](https://github.com/OutOfTheVoid/ProjectRed/wiki/Dependencies)
