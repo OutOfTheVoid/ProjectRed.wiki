@@ -23,4 +23,4 @@ At the moment, the only way that Project Red is being built is for the AudioTest
 
 ---------------------------
 
-Note* that the premake script is setup to use %HOMEPATH%/lib and %HOMEPATH%/include for dependency headers and libraries, so you may want to change this based on how you've collected the dependencies.
+Note* that the premake script is setup to use `%HOMEPATH%/lib` and `%HOMEPATH%/include` for dependency headers and libraries, so you may want to change this based on how you've collected the dependencies.
